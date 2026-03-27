@@ -1,0 +1,15 @@
+print("准备就绪！")
+--初始化所有准备的好类别名
+require("InitClass")
+--初始化道具表信息
+require("ItemData")
+--初始化玩家数据
+require("PlayerData")
+--初始化面板基类
+require("BasePanel")
+--初始化主面板
+require("MainPanel")
+--初始化背包面板
+require("BagPanel")
+require("ItemGrid")
+MainPanel:ShowMe("MainPanel")
